@@ -1,0 +1,9 @@
+email,name,company
+alex.morgan@acme-demo.io,Alex Morgan,Acme Demo
+priya.nair@cloudscale.dev,Priya Nair,CloudScale
+daniel.kim@launchops.ai,Daniel Kim,LaunchOps
+sara.lee@finflow.co,Sara Lee,FinFlow
+ALEX.MORGAN@ACME-DEMO.IO,Alex Duplicate,Acme Demo
+priya.nair@cloudscale.dev,Priya Duplicate,CloudScale
+bad-email@nodot,Invalid User,Bad Co
+broken@@domain.com,Broken Email,Test Co
